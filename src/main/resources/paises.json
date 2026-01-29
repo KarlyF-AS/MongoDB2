@@ -1,0 +1,23 @@
+[
+  {
+    "id": "pais1",
+    "nome": "India",
+    "organizacion": "República Federal Parlamentaria",
+    "partidos": ["BJP", "Congreso Nacional Indio", "AAP", "TMC"],
+    "idPresidente": "pres1"
+  },
+  {
+    "id": "pais2",
+    "nome": "Rumania",
+    "organizacion": "República Semi-Presidencialista",
+    "partidos": ["PSD", "PNL", "USR", "AUR"],
+    "idPresidente": "pres2"
+  },
+  {
+    "id": "pais3",
+    "nome": "Chipre",
+    "organizacion": "República Presidencialista",
+    "partidos": ["DISY", "AKEL", "DIKO", "EDEK"],
+    "idPresidente": "pres3"
+  }
+]

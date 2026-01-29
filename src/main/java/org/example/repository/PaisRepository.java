@@ -1,4 +1,9 @@
 package org.example.repository;
 
-public interface PaisRepository {
+import org.springframework.data.mongodb.repository.MongoRepository;
+import org.springframework.stereotype.Repository;
+import org.example.model.Pais;
+
+@Repository
+public interface PaisRepository extends MongoRepository<Pais, String> {
 }

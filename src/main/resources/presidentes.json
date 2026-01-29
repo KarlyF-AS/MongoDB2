@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pres1",
+    "nome": "Droupadi Murmu",
+    "idades": 66,
+    "partido": "BJP"
+  },
+  {
+    "id": "pres2",
+    "nome": "Klaus Iohannis",
+    "idades": 64,
+    "partido": "PNL"
+  },
+  {
+    "id": "pres3",
+    "nome": "Nikos Christodoulides",
+    "idades": 56,
+    "partido": "Independiente"
+  }
+]
